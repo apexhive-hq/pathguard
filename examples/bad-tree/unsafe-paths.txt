@@ -1,0 +1,19 @@
+# pathguard unsafe path fixtures (strings only; do not create reserved device files)
+nested/CON.txt
+AUX
+NUL
+PRN.log
+COM1/data.json
+COM9.txt
+LPT1
+LPT9.out
+weird/<illegal>.txt
+quoted/"name".txt
+pipe/a|b.txt
+question/what?.md
+star/file*.js
+trailing/name.
+trailing/name 
+docs/File.txt
+docs/file.txt
+overlong/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.txt

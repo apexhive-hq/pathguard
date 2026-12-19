@@ -1,0 +1,1 @@
+This file is safe. The unsafe names live in unsafe-paths.txt as strings only.

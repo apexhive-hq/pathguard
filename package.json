@@ -1,0 +1,54 @@
+{
+  "name": "pathguard",
+  "version": "1.0.0",
+  "description": "Local-first CLI that scans Git-tracked and local file trees for Windows and cross-platform unsafe paths: reserved names, illegal characters, trailing dots or spaces, over-long paths, and case conflicts.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/pathguard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apexhive-hq/pathguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/pathguard/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "pathguard": "bin/pathguard.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/*.test.js",
+    "test:e2e": "node scripts/e2e.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build:prod": "node scripts/build-prod.mjs",
+    "pathguard": "node bin/pathguard.js"
+  },
+  "keywords": [
+    "path",
+    "windows",
+    "reserved-names",
+    "case-conflict",
+    "max-path",
+    "cli",
+    "security"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "~5.9.3"
+  }
+}

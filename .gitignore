@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+*.tgz
+*.log
+coverage/
+.env
+*.sqlite
+*.db
